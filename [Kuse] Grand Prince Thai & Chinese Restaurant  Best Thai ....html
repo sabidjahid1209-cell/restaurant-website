@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grand Prince Thai & Chinese Restaurant | Best Thai & Chinese in Dhaka</title>
+    <meta name="description" content="Grand Prince Thai & Chinese Restaurant in Dhaka offers authentic Thai and Chinese flavors. Best family restaurant in Dhaka for weddings, parties, and casual dining.">
+    <meta name="keywords" content="Best Thai restaurant in Dhaka, Chinese restaurant Dhaka, Family restaurant Dhaka, Grand Prince Restaurant, Thai Soup Dhaka">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            gold: `#D9AC48`,
+                            red: `#8B0000`,
+                            dark: `#202020`,
+                            light: `#FFFFFF`
+                        }
+                    },
+                    fontFamily: {
+                        sans: [`Poppins`, `sans-serif`],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        body { background-color: #202020; color: white; font-family: 'Poppins', sans-serif; }
+        
+        .glass-header {
+            background: rgba(32, 32, 32, 0.8);
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .gold-gradient-text {
+            background: linear-gradient(45deg, #D9AC48, #FFCC5D);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .hero-overlay {
+            background: linear-gradient(to bottom, rgba(32,32,32,0.4), rgba(32,32,32,0.9));
+        }
+
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-8px);
+            border-color: #D9AC48;
+        }
+
+        .kuse-branding {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #D9AC48;
+            font-size: 0.9rem;
+            text-decoration: none;
+            transition: opacity 0.3s ease;
+        }
+        .kuse-branding:hover {
+            opacity: 0.8;
+        }
+        .kuse-branding svg {
+            height: 1.2em;
+        }
+
+        .mobile-menu {
+            display: none;
+            position: fixed;
+            top: 72px;
+            left: 0;
+            width: 100%;
+            background: #202020;
+            z-index: 40;
+            padding: 20px;
+            border-bottom: 2px solid #D9AC48;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fade-in { animation: fadeIn 0.8s ease-out forwards; }
+    </style>
+</head>
+<body class="font-[Poppins] text-white bg-[#202020]">
+
+    <!-- Sticky Header -->
+    <header class="fixed top-0 left-0 w-full z-50 glass-header">
+        <div class="container mx-auto px-4 h-20 flex items-center justify-between">
+            <div class="flex flex-col">
+                <a href="#" class="text-2xl font-bold gold-gradient-text tracking-tighter">GRAND PRINCE</a>
+                <span class="text-[10px] uppercase tracking-widest text-gray-400">Thai & Chinese Restaurant</span>
+            </div>
+
+            <!-- Desktop Nav -->
+            <nav class="hidden lg:flex items-center gap-8">
+                <a href="#menu" class="hover:text-brand-gold transition-colors">Menu</a>
+                <a href="#about" class="hover:text-brand-gold transition-colors">About</a>
+                <a href="#reviews" class="hover:text-brand-gold transition-colors">Reviews</a>
+                <a href="#gallery" class="hover:text-brand-gold transition-colors">Gallery</a>
+                <a href="#contact" class="hover:text-brand-gold transition-colors">Contact</a>
+                <a href="https://www.foodpanda.com.bd/" target="_blank" class="bg-brand-gold text-brand-dark px-6 py-2 rounded-full font-semibold hover:bg-white transition-all">Order Now</a>
+            </nav>
+
+            <!-- Mobile Toggle -->
+            <button id="menu-toggle" class="lg:hidden text-brand-gold">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-nav" class="mobile-menu shadow-2xl">
+        <div class="flex flex-col gap-6 text-center text-lg">
+            <a href="#menu" onclick="toggleMenu()">Menu</a>
+            <a href="#about" onclick="toggleMenu()">About</a>
+            <a href="#reviews" onclick="toggleMenu()">Reviews</a>
+            <a href="#gallery" onclick="toggleMenu()">Gallery</a>
+            <a href="#contact" onclick="toggleMenu()">Contact</a>
+            <a href="https://www.foodpanda.com.bd/" class="bg-brand-gold text-brand-dark py-3 rounded-lg font-bold">Order via Foodpanda</a>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="relative h-screen flex items-center justify-center overflow-hidden">
+            <div class="absolute inset-0 z-0">
+                <img src="https://api.kuse.ai/api/folder/v1/file/8ffde486c88ea9e514acff50f4b0a085db86bfea9a0305b902883c9bc1c4f974_2961668.jpeg" alt="Grand Prince Hero" class="w-full h-full object-cover">
+                <div class="absolute inset-0 hero-overlay"></div>
+            </div>
+            
+            <div class="relative z-10 text-center px-4 max-w-4xl animate-fade-in">
+                <div class="flex items-center justify-center gap-2 mb-4">
+                    <span class="text-brand-gold">★★★★★</span>
+                    <span class="text-sm tracking-widest text-gray-300">4.1 RATING (2,700+ REVIEWS)</span>
+                </div>
+                <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">Authentic Thai & Chinese <br><span class="gold-gradient-text">Flavors in Dhaka</span></h1>
+                <p class="text-lg md:text-xl text-gray-200 mb-10 max-w-2xl mx-auto">Experience the finest culinary traditions at Nobi Tower. From sizzling Szechuan to aromatic Thai soups, we bring the Orient to your plate.</p>
+                
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="#menu" class="w-full sm:w-auto px-10 py-4 bg-brand-gold text-brand-dark rounded-[12px] font-bold hover:scale-105 transition-transform">View Menu</a>
+                    <a href="https://www.foodpanda.com.bd/" class="w-full sm:w-auto px-10 py-4 bg-transparent border-2 border-white text-white rounded-[12px] font-bold hover:bg-white hover:text-brand-dark transition-all">Order Now</a>
+                    <a href="#contact" class="w-full sm:w-auto px-10 py-4 bg-brand-red text-white rounded-[12px] font-bold hover:bg-red-700 transition-colors">Book a Table</a>
+                </div>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <div class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-brand-gold" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+                </svg>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="py-12 bg-[#1a1a1a] border-y border-[rgba(255,255,255,0.05)]">
+            <div class="container mx-auto px-4">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                    <div>
+                        <div class="text-4xl font-bold text-brand-gold">4.1</div>
+                        <div class="text-xs text-gray-400 uppercase tracking-widest mt-2">Google Rating</div>
+                    </div>
+                    <div>
+                        <div class="text-4xl font-bold text-brand-gold">2,700+</div>
+                        <div class="text-xs text-gray-400 uppercase tracking-widest mt-2">Happy Reviews</div>
+                    </div>
+                    <div>
+                        <div class="text-4xl font-bold text-brand-gold">15+</div>
+                        <div class="text-xs text-gray-400 uppercase tracking-widest mt-2">Years Excellence</div>
+                    </div>
+                    <div>
+                        <div class="text-4xl font-bold text-brand-gold">100%</div>
+                        <div class="text-xs text-gray-400 uppercase tracking-widest mt-2">Halal Certified</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Menu Categories Section -->
+        <section id="menu" class="py-24 bg-[#202020]">
+            <div class="container mx-auto px-4">
+                <div class="flex flex-col md:flex-row items-end justify-between mb-16">
+                    <div class="max-w-2xl">
+                        <h2 class="text-brand-gold text-sm font-bold tracking-[0.3em] uppercase mb-4">Our Menu</h2>
+                        <h3 class="text-4xl md:text-5xl font-bold">Discover Your <span class="text-brand-gold">New Favorites</span></h3>
+                    </div>
+                    <div class="mt-6 md:mt-0 flex gap-4 overflow-x-auto pb-4 no-scrollbar">
+                        <button class="px-6 py-2 rounded-full border border-brand-gold bg-brand-gold text-brand-dark font-semibold whitespace-nowrap">All Items</button>
+                        <button class="px-6 py-2 rounded-full border border-[rgba(255,255,255,0.1)] hover:border-brand-gold transition-colors whitespace-nowrap">Thai Soup</button>
+                        <button class="px-6 py-2 rounded-full border border-[rgba(255,255,255,0.1)] hover:border-brand-gold transition-colors whitespace-nowrap">Fried Rice</button>
+                        <button class="px-6 py-2 rounded-full border border-[rgba(255,255,255,0.1)] hover:border-brand-gold transition-colors whitespace-nowrap">Seafood</button>
+                    </div>
+                </div>
+
+                <div class="grid lg:grid-cols-3 gap-8">
+                    <!-- Featured Menu Card -->
+                    <div class="lg:col-span-1 rounded-[20px] overflow-hidden group relative">
+                        <img src="https://api.kuse.ai/api/folder/v1/file/f5868010fb0c37f0826a020a32a689fbeaf4bda444ec2a83784f9ed6e87cbda0_2961660.jpeg" alt="Featured Dish" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#202020] to-transparent p-8 flex flex-col justify-end">
+                            <span class="bg-brand-red text-white text-xs px-3 py-1 rounded-full w-fit mb-3">CHEF'S SPECIAL</span>
+                            <h4 class="text-3xl font-bold mb-2">Grand Prince Special Fried Rice</h4>
+                            <p class="text-gray-300 mb-4">Perfectly seasoned rice with fresh prawns, chicken, and secret spices.</p>
+                            <span class="text-2xl font-bold text-brand-gold">৳ 450++</span>
+                        </div>
+                    </div>
+
+                    <!-- Menu List -->
+                    <div class="lg:col-span-2 grid md:grid-cols-2 gap-6">
+                        <div class="p-6 rounded-[16px] border border-[rgba(255,255,255,0.08)] bg-[#252525] card-hover">
+                            <div class="flex justify-between items-start mb-2">
+                                <h5 class="text-xl font-bold">Special Thai Soup</h5>
+                                <span class="text-brand-gold font-bold">৳ 420</span>
+                            </div>
+                            <p class="text-sm text-gray-400">Authentic spicy and sour flavors with fresh herbs and mushrooms.</p>
+                        </div>
+                        <div class="p-6 rounded-[16px] border border-[rgba(255,255,255,0.08)] bg-[#252525] card-hover">
+                            <div class="flex justify-between items-start mb-2">
+                                <h5 class="text-xl font-bold">Szechuan Chicken</h5>
+                                <span class="text-brand-gold font-bold">৳ 550</span>
+                            </div>
+                            <p class="text-sm text-gray-400">Crispy chicken tossed in bold peppers and savory sauce.</p>
+                        </div>
+                        <div class="p-6 rounded-[16px] border border-[rgba(255,255,255,0.08)] bg-[#252525] card-hover">
+                            <div class="flex justify-between items-start mb-2">
+                                <h5 class="text-xl font-bold">Golden Fried Prawns</h5>
+                                <span class="text-brand-gold font-bold">৳ 680</span>
+                            </div>
+                            <p class="text-sm text-gray-400">Jumbo prawns fried to perfection in a light crispy batter.</p>
+                        </div>
+                        <div class="p-6 rounded-[16px] border border-[rgba(255,255,255,0.08)] bg-[#252525] card-hover">
+                            <div class="flex justify-between items-start mb-2">
+                                <h5 class="text-xl font-bold">Mixed Wonton (10pcs)</h5>
+                                <span class="text-brand-gold font-bold">৳ 320</span>
+                            </div>
+                            <p class="text-sm text-gray-400">Hand-folded dumplings served with our signature chili dip.</p>
+                        </div>
+                        <div class="p-6 rounded-[16px] border border-[rgba(255,255,255,0.08)] bg-[#252525] card-hover">
+                            <div class="flex justify-between items-start mb-2">
+                                <h5 class="text-xl font-bold">Cashew Nut Salad</h5>
+                                <span class="text-brand-gold font-bold">৳ 380</span>
+                            </div>
+                            <p class="text-sm text-gray-400">Fresh greens, roasted nuts, and a zesty lime dressing.</p>
+                        </div>
+                        <div class="p-6 rounded-[16px] border border-[rgba(255,255,255,0.08)] bg-[#252525] card-hover">
+                            <div class="flex justify-between items-start mb-2">
+                                <h5 class="text-xl font-bold">Beef With Chili Onion</h5>
+                                <span class="text-brand-gold font-bold">৳ 590</span>
+                            </div>
+                            <p class="text-sm text-gray-400">Tender beef slices stir-fried with aromatic onions and chilies.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section id="about" class="py-24 bg-[#1a1a1a]">
+            <div class="container mx-auto px-4">
+                <div class="flex flex-col lg:flex-row items-center gap-16">
+                    <div class="lg:w-1/2 relative">
+                        <div class="relative rounded-[20px] overflow-hidden shadow-2xl">
+                            <img src="https://api.kuse.ai/api/folder/v1/file/d3e6370c1b9294518cbe94fe42da81bda45f25527f5d0205e88ffd28d92727a7_2961669.jpeg" alt="Restaurant Ambiance" class="w-full aspect-[4/5] object-cover">
+                        </div>
+                        <div class="absolute -bottom-10 -right-10 bg-brand-gold p-10 rounded-[20px] hidden md:block">
+                            <div class="text-brand-dark">
+                                <p class="text-5xl font-bold">15+</p>
+                                <p class="text-sm font-bold uppercase tracking-widest">Years of<br>Service</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="lg:w-1/2">
+                        <h2 class="text-brand-gold text-sm font-bold tracking-[0.3em] uppercase mb-4">Our Story</h2>
+                        <h3 class="text-4xl md:text-5xl font-bold mb-8">Serving Excellence <br>Since <span class="text-brand-gold">2009</span></h3>
+                        <p class="text-gray-300 text-lg mb-6">Located at the heart of Dhaka, Grand Prince Thai & Chinese Restaurant has been the destination for families and food enthusiasts for over a decade. Our mission is to blend authentic Asian flavors with a modern dining experience.</p>
+                        <p class="text-gray-400 mb-8">Whether you're planning an intimate family dinner, a grand wedding reception, or a corporate hangout, our elegant interior and professional staff ensure every moment is memorable. We pride ourselves on using the freshest local ingredients and traditional cooking techniques.</p>
+                        
+                        <ul class="grid grid-cols-2 gap-6 mb-10">
+                            <li class="flex items-center gap-3">
+                                <span class="bg-brand-gold/20 p-2 rounded-full text-brand-gold">✓</span>
+                                <span class="font-medium">Premium Event Hosting</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="bg-brand-gold/20 p-2 rounded-full text-brand-gold">✓</span>
+                                <span class="font-medium">Signature Recipes</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="bg-brand-gold/20 p-2 rounded-full text-brand-gold">✓</span>
+                                <span class="font-medium">Cozy Family Atmosphere</span>
+                            </li>
+                            <li class="flex items-center gap-3">
+                                <span class="bg-brand-gold/20 p-2 rounded-full text-brand-gold">✓</span>
+                                <span class="font-medium">Central Location</span>
+                            </li>
+                        </ul>
+
+                        <div class="p-6 rounded-[16px] bg-[#252525] border-l-4 border-brand-gold">
+                            <p class="italic text-gray-300">"We don't just serve food; we create memories that last a lifetime."</p>
+                            <p class="mt-4 font-bold text-brand-gold">— Managing Director</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section id="reviews" class="py-24 bg-[#202020] border-t border-[rgba(255,255,255,0.05)]">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-16">
+                    <h2 class="text-brand-gold text-sm font-bold tracking-[0.3em] uppercase mb-4">Testimonials</h2>
+                    <h3 class="text-4xl font-bold">What Our Guests Say</h3>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="p-8 rounded-[20px] bg-[#252525] border border-[rgba(255,255,255,0.05)] card-hover">
+                        <div class="text-brand-gold mb-4 text-xl">★★★★★</div>
+                        <p class="text-gray-300 mb-8 leading-relaxed">"The Thai Soup here is absolutely authentic! It's our family's favorite spot for Friday lunches. The environment is clean and the service is always prompt."</p>
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-full bg-brand-gold flex items-center justify-center font-bold text-brand-dark">RH</div>
+                            <div>
+                                <h6 class="font-bold">Rahat Hasan</h6>
+                                <p class="text-xs text-gray-500">Google Local Guide</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-8 rounded-[20px] bg-[#252525] border border-[rgba(255,255,255,0.05)] card-hover">
+                        <div class="text-brand-gold mb-4 text-xl">★★★★☆</div>
+                        <p class="text-gray-300 mb-8 leading-relaxed">"Hosted my sister's wedding party here. The staff was incredibly helpful with the arrangements and the food was praised by everyone. 10/10 recommendation!"</p>
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-full bg-brand-gold flex items-center justify-center font-bold text-brand-dark">SA</div>
+                            <div>
+                                <h6 class="font-bold">Sara Ahmed</h6>
+                                <p class="text-xs text-gray-500">Family Customer</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-8 rounded-[20px] bg-[#252525] border border-[rgba(255,255,255,0.05)] card-hover">
+                        <div class="text-brand-gold mb-4 text-xl">★★★★★</div>
+                        <p class="text-gray-300 mb-8 leading-relaxed">"Best Fried Rice in Mohammadpur area. The quantity is generous and the taste is consistent every time I order via Foodpanda."</p>
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 rounded-full bg-brand-gold flex items-center justify-center font-bold text-brand-dark">IK</div>
+                            <div>
+                                <h6 class="font-bold">Imtiaz Kabir</h6>
+                                <p class="text-xs text-gray-500">Foodie</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-12 text-center">
+                    <a href="https://www.google.com/search?q=Grand+Prince+Dhaka+reviews" target="_blank" class="text-brand-gold hover:underline font-medium">Read all 2,700+ reviews on Google</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="py-24 bg-[#1a1a1a]">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-16">
+                    <h2 class="text-brand-gold text-sm font-bold tracking-[0.3em] uppercase mb-4">Gallery</h2>
+                    <h3 class="text-4xl font-bold">Visual Feast</h3>
+                </div>
+                
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div class="aspect-square overflow-hidden rounded-xl">
+                        <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&q=80&w=800" alt="Dish 1" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="aspect-square overflow-hidden rounded-xl md:row-span-2 md:h-full">
+                        <img src="https://images.unsplash.com/photo-1525755662778-989d0524087e?auto=format&fit=crop&q=80&w=800" alt="Interior" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="aspect-square overflow-hidden rounded-xl">
+                        <img src="https://images.unsplash.com/photo-1534422298391-e4f8c170db76?auto=format&fit=crop&q=80&w=800" alt="Dish 2" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="aspect-square overflow-hidden rounded-xl">
+                        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&q=80&w=800" alt="Dish 3" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="aspect-square overflow-hidden rounded-xl">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=800" alt="Event" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="aspect-square overflow-hidden rounded-xl">
+                        <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&q=80&w=800" alt="Interior 2" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+                    </div>
+                    <div class="aspect-square overflow-hidden rounded-xl">
+                        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&q=80&w=800" alt="Dish 4" class="w-full h-full object-cover hover:scale-110 transition-transform duration-500">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact & Booking -->
+        <section id="contact" class="py-24 bg-[#202020]">
+            <div class="container mx-auto px-4">
+                <div class="grid lg:grid-cols-2 gap-16">
+                    <div>
+                        <h2 class="text-brand-gold text-sm font-bold tracking-[0.3em] uppercase mb-4">Get In Touch</h2>
+                        <h3 class="text-4xl font-bold mb-8">Plan Your Visit</h3>
+                        
+                        <div class="space-y-8 mb-12">
+                            <div class="flex items-start gap-6">
+                                <div class="w-12 h-12 rounded-full bg-brand-gold/10 flex items-center justify-center text-brand-gold shrink-0">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h5 class="text-xl font-bold mb-1">Our Location</h5>
+                                    <p class="text-gray-400">Nobi Tower, 30 Ring Rd, Dhaka 1207, Bangladesh</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-6">
+                                <div class="w-12 h-12 rounded-full bg-brand-gold/10 flex items-center justify-center text-brand-gold shrink-0">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h5 class="text-xl font-bold mb-1">Phone Number</h5>
+                                    <p class="text-gray-400">01712-838715</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-6">
+                                <div class="w-12 h-12 rounded-full bg-brand-gold/10 flex items-center justify-center text-brand-gold shrink-0">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <h5 class="text-xl font-bold mb-1">Opening Hours</h5>
+                                    <p class="text-gray-400">11:30 AM – 11:00 PM (Daily)</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Map Placeholder -->
+                        <div class="w-full h-64 rounded-[20px] bg-[#1a1a1a] border border-[rgba(255,255,255,0.1)] overflow-hidden">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3651.5836934898236!2d90.354674!3d23.762194!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjPCsDQ1JzQzLjkiTiA5MMKwMjEnMTYuOCJF!5e0!3m2!1sen!2sbd!4v1620000000000!5m2!1sen!2sbd" 
+                                width="100%" height="100%" style="border:0; filter: grayscale(1) invert(0.9);" allowfullscreen="" loading="lazy"></iframe>
+                        </div>
+                    </div>
+
+                    <!-- Booking Form -->
+                    <div class="bg-[#252525] p-10 rounded-[20px] border border-brand-gold/10 shadow-xl">
+                        <h4 class="text-2xl font-bold mb-6">Reservation Inquiry</h4>
+                        <form class="space-y-4">
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <input type="text" placeholder="Your Name" class="w-full bg-[#1a1a1a] border border-white/10 rounded-lg px-4 py-3 focus:outline-none focus:border-brand-gold text-white">
+                                <input type="tel" placeholder="Phone Number" class="w-full bg-[#1a1a1a] border border-white/10 rounded-lg px-4 py-3 focus:outline-none focus:border-brand-gold text-white">
+                            </div>
+                            <div class="grid md:grid-cols-2 gap-4">
+                                <input type="date" class="w-full bg-[#1a1a1a] border border-white/10 rounded-lg px-4 py-3 focus:outline-none focus:border-brand-gold text-white">
+                                <select class="w-full bg-[#1a1a1a] border border-white/10 rounded-lg px-4 py-3 focus:outline-none focus:border-brand-gold text-white">
+                                    <option>Guests (2-4)</option>
+                                    <option>Guests (5-10)</option>
+                                    <option>Large Event (10+)</option>
+                                </select>
+                            </div>
+                            <textarea rows="4" placeholder="Any Special Requests? (e.g. Birthday decoration)" class="w-full bg-[#1a1a1a] border border-white/10 rounded-lg px-4 py-3 focus:outline-none focus:border-brand-gold text-white"></textarea>
+                            <button type="button" class="w-full py-4 bg-brand-gold text-brand-dark font-bold rounded-lg hover:bg-white transition-all uppercase tracking-widest">Send Inquiry</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#1a1a1a] pt-20 pb-10 border-t border-[rgba(255,255,255,0.05)]">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-12 mb-16">
+                <div class="col-span-1 md:col-span-2">
+                    <div class="text-3xl font-bold gold-gradient-text mb-4">GRAND PRINCE</div>
+                    <p class="text-gray-400 max-w-sm mb-6">Authentic Thai and Chinese culinary experience in the heart of Dhaka. Quality ingredients, exceptional service, and a warm atmosphere for you and your loved ones.</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-brand-gold transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-brand-gold transition-colors">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.947.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h6 class="font-bold mb-6 uppercase tracking-widest text-brand-gold">Quick Links</h6>
+                    <ul class="space-y-4 text-gray-400">
+                        <li><a href="#menu" class="hover:text-white">Menu</a></li>
+                        <li><a href="#about" class="hover:text-white">About Us</a></li>
+                        <li><a href="#reviews" class="hover:text-white">Reviews</a></li>
+                        <li><a href="#contact" class="hover:text-white">Reservations</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h6 class="font-bold mb-6 uppercase tracking-widest text-brand-gold">Order Now</h6>
+                    <a href="https://www.foodpanda.com.bd/" target="_blank" class="block bg-brand-red text-white p-4 rounded-lg text-center font-bold mb-4 hover:bg-red-700 transition-colors">
+                        Order via Foodpanda
+                    </a>
+                    <p class="text-xs text-gray-500 text-center">Home delivery available in Mohammadpur & surrounding areas.</p>
+                </div>
+            </div>
+
+            <div class="border-t border-[rgba(255,255,255,0.05)] pt-10 flex flex-col md:flex-row justify-between items-center gap-6">
+                <p class="text-gray-500 text-sm">© 2024 Grand Prince Thai & Chinese Restaurant. All rights reserved.</p>
+                
+                <a href="https://kuse.ai" class="kuse-branding">
+                    made with
+                    <svg viewBox="0,0,160,44" xmlns="http://www.w3.org/2000/svg"><path d="m.01,20.65C-.43,8.25,9.3-2.03,22.04.34,34.78,2.72,43.29,8.32,43.29,22.9s-8.66,19.01-22.03,20.3C7.9,44.5.46,33.05.01,20.65z" fill="currentColor"/><path fill-rule="evenodd" clip-rule="evenodd" d="m146.76,7.94c8.07,0,13.24,6.15,13.24,14.58v1.39h-20.75c.45,4.05,3.51,7.37,8.57,7.37,2.62,0,5.73-1.05,7.62-2.94l2.67,3.83c-2.67,2.55-6.62,3.88-10.9,3.88-8.07,0-14.08-5.6-14.08-14.08,0-7.76,5.67-14.02,13.63-14.02zm0,4.77c-5.01,0-7.29,3.83-7.57,7.1h15.13c-.11-3.16-2.28-7.1-7.57-7.1z" fill="currentColor"/><path d="m86.64,24.49c0,4.15,2.39,6.84,6.84,6.84,4.4,0,6.84-2.69,6.84-6.84V8.55h5.37v16.33c0,6.7-4.06,11.14-12.21,11.14-8.21,0-12.21-4.5-12.21-11.09V8.55h5.37v15.94zm32.99-16.55c4.49,0,8.06,1.47,10.6,3.86l-2.59,3.81c-2.05-2-5.28-3.08-8.06-3.08-2.88,0-4.84,1.37-4.84,3.32,0,1.91,2.64,2.54,5.81,3.27,4.59,1.08,10.26,2.4,10.26,8.46,0,4.94-3.76,8.41-11.14,8.41-4.98,0-8.94-1.76-11.24-4.11l2.54-4.11c1.86,1.91,5.18,3.67,8.84,3.67,3.91,0,5.57-1.66,5.57-3.62,0-2.3-2.88-2.98-6.21-3.76-4.54-1.08-9.87-2.3-9.87-8.06,0-4.5,4.2-8.06,10.31-8.06zM60.79,20.82,71.44,8.55h6.5L66.46,21.26,78.82,35.44h-6.5l-9.28-11.1-2.25,2.49v8.6h-5.33V8.55h5.33v12.27z" fill="currentColor"/></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const menuToggle = document.getElementById(`menu-toggle`);
+        const mobileNav = document.getElementById(`mobile-nav`);
+        let isOpen = false;
+
+        menuToggle.addEventListener(`click`, () => {
+            isOpen = !isOpen;
+            mobileNav.style.display = isOpen ? `block` : `none`;
+        });
+
+        function toggleMenu() {
+            isOpen = false;
+            mobileNav.style.display = `none`;
+        }
+
+        // Header scroll effect
+        window.addEventListener(`scroll`, () => {
+            const header = document.querySelector(`.glass-header`);
+            if (window.scrollY > 50) {
+                header.classList.add(`py-2`);
+                header.style.backgroundColor = `rgba(32, 32, 32, 0.95)`;
+            } else {
+                header.classList.remove(`py-2`);
+                header.style.backgroundColor = `rgba(32, 32, 32, 0.8)`;
+            }
+        });
+    </script>
+    <script src="https://cdn.kuse.ai/sdk.prd.js"></script>
+</body>
+</html></html>
